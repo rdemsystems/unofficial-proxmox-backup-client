@@ -1,0 +1,28 @@
+Architectures: amd64 arm64
+Codename: stable
+Components: main
+Date: Tue, 22 Dec 2026 04:26:22 +0000
+Description: Unofficial mirror of Proxmox's proxmox-backup-client-static, not affiliated with Proxmox Server Solutions GmbH
+Label: unofficial-repository-proxmox-backup-client
+Origin: unofficial-repository-proxmox-backup-client
+Suite: stable
+MD5Sum:
+ b6d081472513a0ebceedd4bbc3b86544             1728 main/binary-amd64/Packages
+ af1aac4681691aebd8019ff5f2d4c42f              761 main/binary-amd64/Packages.gz
+ 6789847b0abe4a3e5db652073fa01242             1730 main/binary-arm64/Packages
+ 7981566a432fa492d651f86903cc161e              767 main/binary-arm64/Packages.gz
+SHA1:
+ 1f571be04343a5ca0643b8d54e92a1e96afc9b76             1728 main/binary-amd64/Packages
+ cbf4aa986c236f26ecc69ec1b241b955cf7caa5c              761 main/binary-amd64/Packages.gz
+ 0082bac870010f81c105d4d934afeeb9a01cb38e             1730 main/binary-arm64/Packages
+ 0bbef54f0955809af4701cd9c340fcea48db360b              767 main/binary-arm64/Packages.gz
+SHA256:
+ 72f3e9a78211b33e70f4585fe3e0d6d1bbfc915499ff8bb13b4797727284e5b2             1728 main/binary-amd64/Packages
+ ed5743fee1bdc7724a93343bdc021543866751bbbce3eed91d5a81192cc00ab0              761 main/binary-amd64/Packages.gz
+ 5feb68e1f2c6b1b2a7c3afeba194ca36f67a554630349987665f5009b483ca4b             1730 main/binary-arm64/Packages
+ 50a480b62c7d1031998a38c1437a24626924c4d504d0f7052c9fececef018000              767 main/binary-arm64/Packages.gz
+SHA512:
+ 31cb8ed626aee50517e16f30c98b33e357c279053b0d206d5788f1066dcaf4bdc6f879d06a8ef97e6df021b412fb734eb877650e38e34fc21ea048b3227e682e             1728 main/binary-amd64/Packages
+ c67aad2d40a33baf2aea5ac6fe50451809332eaba9626a20ffc2533e29cdb7b73b22e1971a5eaee054682aaa2921cb6b59bfcf37641439f1162304f371eb7d82              761 main/binary-amd64/Packages.gz
+ 7d2d4625b681e7dc6585a800129bfde26e9d002a685fe81e05a07a907b38a7bab9cdbb02d894f6d90416916cd21cecb2ce20d1deaa12c4220ac45a0f3c9a7871             1730 main/binary-arm64/Packages
+ 1ba9f8a33af603d84401a0c5cfaa460fb9fc56ee18b558a9ed7c5a88d22018356d8735e358e566fb08d26c556163570acd0f99c7d7bce14ec7ceeb2b8bfbd10b              767 main/binary-arm64/Packages.gz
